@@ -1,5 +1,5 @@
 {
-  "package_version": "1.1.0",
+  "package_version": "1.2.0",
   "scope": "Public scientific code and licensed or derived data for the original and revised engineering studies",
   "files": [
     {
@@ -14,13 +14,13 @@
     },
     {
       "path": ".zenodo.json",
-      "bytes": 1027,
-      "sha256": "bfa117e208bbc3d0b7dee2a1820ab18de2f5a8af9bc795abf5f3850ad14a8a12"
+      "bytes": 1135,
+      "sha256": "b5a297eb18125ed25fdc00ce6cb368a090ee70e31114167fe0a93e6632d62cf0"
     },
     {
       "path": "CITATION.md",
       "bytes": 1607,
-      "sha256": "882a0c7d150f177633aa100012ec7f751efd435317432803e0abaa4436a70b40"
+      "sha256": "4a8c7a60b75043f0178be1c2198d141211458c333ab7ab879e24ef2d0e010f80"
     },
     {
       "path": "LICENSE",
@@ -34,8 +34,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8288,
-      "sha256": "c6bf4dd8ac71d3ace4ca013a8125f772c724cf0f4cf4bf92f64dea1352fe0910"
+      "bytes": 8952,
+      "sha256": "d472cbed0234b5307b672bf1c2bb7555a56bd72abdeaa227aeb35e6f067bf221"
     },
     {
       "path": "docs/DATA_DICTIONARY.md",
@@ -60,7 +60,7 @@
     {
       "path": "docs/ZENODO_HANDOFF.md",
       "bytes": 760,
-      "sha256": "e0f33c4f6bab5745ac4fc68e3e55c284a4bc9118de32e960ed0455ddf148fdf1"
+      "sha256": "0d62505cedbe4ad607a59ea6b3f7a49149fbe03458994e6006e0ea674252b04f"
     },
     {
       "path": "literature/parameters_mucci_2023.json",
@@ -729,13 +729,48 @@
     },
     {
       "path": "revision/MANIFEST.sha256",
-      "bytes": 12263,
-      "sha256": "abc5e8c0c3f9526d251b49d97b23e55011d704ff33cda4dde1d4ada98af0265e"
+      "bytes": 12920,
+      "sha256": "c42fccf9b3c1e0ab2900539548f34956c39252e173dc96476207313c480e6478"
     },
     {
       "path": "revision/README.md",
-      "bytes": 7939,
-      "sha256": "e72b1ff2e1a8dcad64fd38670f9298bb69f9a2d0c84040871dba13bf2fd5b92c"
+      "bytes": 8493,
+      "sha256": "47358774b0c1902566c1d999ccfb7f2d3b5c2572834dab31cd8729d09fafe107"
+    },
+    {
+      "path": "revision/analysis_equations/README.md",
+      "bytes": 3209,
+      "sha256": "73c5ae8368dc6f779bd58144c8f5f1827997151740ec1d8f92a6662811283aa4"
+    },
+    {
+      "path": "revision/analysis_equations/expected/reference_rates.csv",
+      "bytes": 2285,
+      "sha256": "9127bd514ac3c71876b5a5ab3cb432fe1bdbca626fb706ea3fd49afe863bc849"
+    },
+    {
+      "path": "revision/analysis_equations/expected/screen_counts.csv",
+      "bytes": 88,
+      "sha256": "3f5ec33d485d990fae207a509fa095ee235fd8f38145aad120371e5e29c5b59a"
+    },
+    {
+      "path": "revision/analysis_equations/expected/surprise_outcomes.csv",
+      "bytes": 732,
+      "sha256": "2f8d9183a7761147fd57526f0f4e978349970cea8132bbc88e881d0b2f16322d"
+    },
+    {
+      "path": "revision/analysis_equations/inputs/unique_scenarios.csv",
+      "bytes": 22287,
+      "sha256": "f0f76fead17a5b77d94dfe17e0f6453be6a6d7c7bf7591e7792d7c4f40c897cd"
+    },
+    {
+      "path": "revision/analysis_equations/plot_s4.py",
+      "bytes": 4408,
+      "sha256": "297f4bfbecc2610bc3f3422f0af10e41257bfb7639a7b85ee12bfa148e25a315"
+    },
+    {
+      "path": "revision/analysis_equations/verify_equations.py",
+      "bytes": 9328,
+      "sha256": "76ca7521b526af2a53351b06a10ecab308eceaed1e3689df3059c9d522b1a6d3"
     },
     {
       "path": "revision/model_v1/LICENSE",

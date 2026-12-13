@@ -2,6 +2,10 @@
 
 This supplement contains the additional schedule comparisons, deterministic sizing sensitivities, and day-by-day controller experiments reported in the revision. It includes the inputs and outputs needed for independent inspection of every result. Commands below are run from the extracted directory with Python 3.12.
 
+## Reference schedules and response timing (v1.2.0)
+
+Run `python analysis_equations/verify_equations.py` to check the recovery thresholds, 69 distinct design scenarios and the four surprise interruptions. See the [analytical checks](analysis_equations/README.md) for CSV output and instructions for Figure S4. The 16 operating replays include one repeat of the January reference setting. The two benchmark durations use synthesis rates frozen from an economic plan accounting for electricity, CO2 and cooling costs. The other sizing controls can adapt.
+
 ## Read or verify the results offline
 
 The sizing summary is in `results/sizing/sizing_experiments.csv`. A status of 0 means an optimal solution and a status of 2 means that HiGHS proved infeasibility. A blank capacity denotes infeasibility. `results/controller/mpc_experiments.csv` distinguishes actual executed shortfall from unexecuted time. The terminal criterion is assessed only for a completed 60-day episode. Each controller directory includes its hourly actions, daily solver diagnostics and outcome report. `trace_verification.csv` and `prefix_verification.csv` summarize independent balance and opportunity-to-use-information checks.

@@ -1,6 +1,10 @@
 # E-methanol feedstock resilience: code and derived data
 
-Portable reproducibility package for **CO2 Backup Requirements for Flexible E-Methanol Production under Supply Interruptions**. Repository version: **1.1.0**. This is engineering scenario analysis, not measured Kassø plant operation, not certification evidence, and not a reproduction of the original Mucci nonlinear optimum or complete Giehl model.
+Portable reproducibility package for **CO2 Backup Requirements for Flexible E-Methanol Production under Supply Interruptions**. Repository version: **1.2.0**. This is engineering scenario analysis, not measured Kassø plant operation, not certification evidence, and not a reproduction of the original Mucci nonlinear optimum or complete Giehl model.
+
+## Recovery thresholds and dispatch checks (v1.2.0)
+
+The [analytical checks](revision/analysis_equations/README.md) construct feasible schedules for the two reference durations at eight levels of recovery headroom. The scripts reproduce Figure S4 and the stock and ramp comparisons on all 69 distinct designs. They also check the difference between the January and May interruptions after seven days of ordinary operation. All data for these checks are local. This version extends the [v1.1.0 release](https://doi.org/10.5281/zenodo.24603279) with derived results from the same model and scenarios.
 
 ## Revision results (v1.1.0)
 
@@ -15,7 +19,7 @@ The original procedures and results below reproduce the initial baseline.
 - Seventy native physical witnesses, seven affine accounting-transfer witnesses and five causal controller replays; necessary stock/recovery/response screen for 69 distinct designs.
 - Seven vector figures from model outputs. Source styles are MIT-licensed SciencePlots, pinned to commit `b9b16959570bd2fbc9ff5118bacc423c3bddd592`; Nature does not endorse this repository.
 
-The public-model comparisons report a 10.38% / 9.85% reduction in minimum firm CO2 backup capacity for 14-/21-day design stresses when production can adjust. Those are scenario outcomes, not observed procurement savings. The normalized screen is necessary, not generally sufficient. Product collection timing, ramp restrictions, early deadlines and inventory recovery remain binding in documented counterexamples.
+For interruptions of 14 and 21 days, the reference design with 15% recovery headroom requires 10.38% and 9.85% less backup than the frozen economic schedule, respectively. Using flat output instead gives 10.55% and 6.85%. Those are scenario outcomes, not observed procurement savings. The normalized screen is necessary, not generally sufficient. Product collection timing, ramp restrictions, early deadlines and inventory recovery remain binding in documented counterexamples.
 
 ## Quick start: no account, credentials or network needed
 
@@ -71,4 +75,4 @@ No private data, credentials, manuscript draft, internal reviewer notes or publi
 
 GitHub: https://github.com/williamjay1/project17-e-methanol-feedstock-resilience
 
-Cite Junjie Zhang (Shanghai International Studies University, ORCID 0009-0004-8821-4018) and the version-specific Zenodo record for the [corresponding GitHub release](https://github.com/williamjay1/project17-e-methanol-feedstock-resilience/releases/tag/v1.1.0). The [concept DOI](https://doi.org/10.5281/zenodo.23162312) identifies the version family. The [original version 1.0.0](https://doi.org/10.5281/zenodo.23162313) documents the initial baseline.
+Cite Junjie Zhang (Shanghai International Studies University, ORCID 0009-0004-8821-4018) and the version-specific Zenodo record for the [corresponding GitHub release](https://github.com/williamjay1/project17-e-methanol-feedstock-resilience/releases/tag/v1.2.0). The [concept DOI](https://doi.org/10.5281/zenodo.23162312) identifies the version family. The [original version 1.0.0](https://doi.org/10.5281/zenodo.23162313) documents the initial baseline.
